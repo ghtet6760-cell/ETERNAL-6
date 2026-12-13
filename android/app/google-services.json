@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "778284297384",
+    "project_id": "eternal-6-93985",
+    "storage_bucket": "eternal-6-93985.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:778284297384:android:407631e3f7c6677c16e69d",
+        "android_client_info": {
+          "package_name": "com.eternal6.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlmeP6MFI-X94OT-I_qDrER-lCDIASzRg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
